@@ -1,0 +1,1 @@
+ERIS IA Android starter project. Source code prepared; APK not compiled in this environment.
